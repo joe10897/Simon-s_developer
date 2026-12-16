@@ -873,7 +873,7 @@
             <div class="flex items-end justify-between">
                 <div class="space-y-0.5 text-left hidden sm:block">
                     <div id="preloader-log-1" class="text-zinc-600 transition-colors">[ .. ] INIT THREE.JS WEBGL MATRIX</div>
-                    <div id="preloader-log-2" class="text-zinc-600 transition-colors">[ .. ] MOUNT 15 SELECTED REPOSITORIES</div>
+                    <div id="preloader-log-2" class="text-zinc-600 transition-colors">[ .. ] MOUNT 16 SELECTED REPOSITORIES</div>
                     <div id="preloader-log-3" class="text-zinc-600 transition-colors">[ .. ] CALIBRATE VIEWFINDER INTERFACE</div>
                 </div>
                 <span class="text-zinc-400 sm:ml-auto">
@@ -1647,7 +1647,7 @@
             const bootSteps = [
                 { threshold: 25, status: "SYSTEM BOOT [0x7F]...", step: "// 0x01_KERNEL" },
                 { threshold: 55, status: "COMPILING THREE.JS PARTICLE MATRIX...", step: "// 0x02_WEBGL" },
-                { threshold: 85, status: "SYNCING 15 NEURAL REPOSITORIES...", step: "// 0x03_REPOS" },
+                { threshold: 85, status: "SYNCING 16 NEURAL REPOSITORIES...", step: "// 0x03_REPOS" },
                 { threshold: 100, status: "ACCESS GRANTED // BREACHING", step: "// 0x04_READY" }
             ];
 
@@ -1686,7 +1686,7 @@
                 if (preloaderStatus) preloaderStatus.textContent = 'ACCESS GRANTED // BREACHING';
                 if (preloaderStep) preloaderStep.textContent = '// 0x04_READY';
                 markLogDone(log1, '[ OK ] THREE.JS WEBGL MATRIX ONLINE');
-                markLogDone(log2, '[ OK ] 15 SELECTED REPOSITORIES INDEXED');
+                markLogDone(log2, '[ OK ] 16 SELECTED REPOSITORIES INDEXED');
                 markLogDone(log3, '[ OK ] VIEWFINDER INTERFACE CALIBRATED');
 
                 const impactDelay = (immediate || prefersReduced) ? 0 : 280;
@@ -1737,7 +1737,7 @@
                 }
                 if (pct >= 62 && !logFlags.l2) {
                     logFlags.l2 = true;
-                    markLogDone(log2, '[ OK ] 15 SELECTED REPOSITORIES INDEXED');
+                    markLogDone(log2, '[ OK ] 16 SELECTED REPOSITORIES INDEXED');
                 }
                 if (pct >= 88 && !logFlags.l3) {
                     logFlags.l3 = true;
@@ -1781,6 +1781,16 @@
         // 3. Project Slider Data & Logic
         // 3. Project Grid Data & Logic
         const projects = [
+            {
+                title: "AirMic 隨身無線麥克風",
+                desc: "免安裝手機 App，透過區網 Wi-Fi 將 Android 手機變為低延遲 Windows 無線麥克風。支援 Win + H 自動開麥、48kHz PCM 串流與實體音響防劫持保護。",
+                tech: ["C#", ".NET Framework 4.x", "WebSocket", "WASAPI", "AudioWorklet", "PWA"],
+                language: "C#",
+                langColor: "#178600",
+                link: "https://github.com/joe10897/AirMic",
+                stars: "16",
+                forks: "2"
+            },
             {
                 title: "Hover AI Reader 網頁懸停解析助手",
                 desc: "Chrome Manifest V3 雙模式 AI 擴充功能。支援滑鼠懸停即時解析選擇與程式題，結合 Cloudflare Workers 安全代理 Gemini API 與極簡透明懸浮層。",
